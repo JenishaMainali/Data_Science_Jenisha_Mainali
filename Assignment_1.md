@@ -1,0 +1,11 @@
+Differences between KDD vs Data Mining Table
+| Basis      | KDD (Knowledge Discovery in Databases)                                                                  | Data Mining                                                                                   |
+| ---------- | ------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------- |
+| Definition | KDD is the overall process of discovering useful knowledge and meaningful patterns from large datasets. | Data Mining is the process of extracting useful patterns and information from large datasets. |
+| Scope      | It is a broader process.                                                                                | It is a part of KDD.                                                                          |
+| Process    | It involves data selection, cleaning, transformation, data mining, and interpretation.                  | It involves applying techniques and algorithms to discover patterns in data.                  |
+| Purpose    | To discover meaningful and useful knowledge.                                                            | To identify hidden patterns, relationships, and trends.                                       |
+| Steps      | It consists of multiple steps.                                                                          | It is one of the steps of KDD.                                                                |
+| Techniques | Includes data cleaning, transformation, mining, and evaluation techniques.                              | Uses classification, clustering, association, and prediction techniques.                      |
+| Output     | Produces useful knowledge and meaningful information.                                                   | Produces patterns and relationships from data.                                                |
+| Example    | Discovering customer behavior through the complete data analysis process.                               | Finding customer purchasing patterns from sales data.                                         |
